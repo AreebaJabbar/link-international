@@ -6,11 +6,11 @@
 
    - #FFFFFF (White)
 
-   - #003B80 (Royal Navy Blue)
+   - #005182 (Royal Navy Blue)
 
-   - #D4A33D (Warm Gold)
+   - #DAA03F (Warm Gold)
 
-   - #001D49 (Midnight Navy Blue)
+   - #01223A (Midnight Navy Blue)
 
    ========================================================================== */
 
@@ -26,27 +26,27 @@
 
   --color-white: #FFFFFF;
 
-  --color-primary-blue: #003B80;
+  --color-primary-blue: #005182;
 
-  --color-gold: #D4A33D;
+  --color-gold: #DAA03F;
 
-  --color-gold-hover: #b88a2a;
+  --color-gold-hover: #BC8429;
 
-  --color-gold-light: #FFF9EE;
+  --color-gold-light: #FDF7EC;
 
-  --color-gold-border: #E8D3A5;
+  --color-gold-border: #EED8A8;
 
-  --color-navy: #001D49;
+  --color-navy: #01223A;
 
-  --color-navy-dark: #001230;
+  --color-navy-dark: #001627;
 
-  --color-navy-light: #0A2E63;
+  --color-navy-light: #0B3959;
 
   --color-bg-light: #F8FAFC;
 
   --color-bg-card: #FFFFFF;
 
-  --color-text-dark: #001D49;
+  --color-text-dark: #01223A;
 
   --color-text-muted: #556987;
 
@@ -66,13 +66,13 @@
 
   /* Shadows */
 
-  --shadow-sm: 0 2px 8px rgba(0, 29, 73, 0.05);
+  --shadow-sm: 0 2px 8px rgba(1, 34, 58, 0.05);
 
-  --shadow-md: 0 6px 20px rgba(0, 29, 73, 0.08);
+  --shadow-md: 0 6px 20px rgba(1, 34, 58, 0.08);
 
-  --shadow-lg: 0 12px 36px rgba(0, 29, 73, 0.12);
+  --shadow-lg: 0 12px 36px rgba(1, 34, 58, 0.12);
 
-  --shadow-gold: 0 6px 20px rgba(212, 163, 61, 0.35);
+  --shadow-gold: 0 6px 20px rgba(218, 160, 63, 0.35);
 
 
 
@@ -402,7 +402,7 @@ button {
 
   background-color: var(--color-white);
 
-  box-shadow: 0 2px 15px rgba(0, 29, 73, 0.06);
+  box-shadow: 0 2px 15px rgba(1, 34, 58, 0.06);
 
   transition: var(--transition-normal);
 
@@ -412,7 +412,7 @@ button {
 
 .site-header.scrolled {
 
-  box-shadow: 0 4px 25px rgba(0, 29, 73, 0.12);
+  box-shadow: 0 4px 25px rgba(1, 34, 58, 0.12);
 
 }
 
@@ -588,7 +588,7 @@ button {
 
   border-color: var(--color-primary-blue);
 
-  box-shadow: 0 4px 14px rgba(0, 59, 128, 0.35);
+  box-shadow: 0 4px 14px rgba(0, 81, 130, 0.35);
 
   transform: translateY(-1px);
 
@@ -792,7 +792,7 @@ button {
 
   border-radius: 999px;
 
-  background: rgba(212, 163, 61, 0.16);
+  background: rgba(218, 160, 63, 0.16);
 
   border: 1px solid var(--color-gold);
 
@@ -1042,7 +1042,7 @@ button {
 
   background: rgba(0, 20, 52, 0.65);
 
-  border: 1.5px solid rgba(212, 163, 61, 0.6);
+  border: 1.5px solid rgba(218, 160, 63, 0.6);
 
   color: #FFFFFF;
 
@@ -1104,7 +1104,7 @@ button {
 
   transform: translateY(-50%) scale(1.1);
 
-  box-shadow: 0 6px 20px rgba(212, 163, 61, 0.45);
+  box-shadow: 0 6px 20px rgba(218, 160, 63, 0.45);
 
 }
 
@@ -1174,7 +1174,7 @@ button {
 
   border-color: var(--color-gold);
 
-  box-shadow: 0 0 12px rgba(212, 163, 61, 0.7);
+  box-shadow: 0 0 12px rgba(218, 160, 63, 0.7);
 
 }
 
@@ -1192,7 +1192,7 @@ button {
 
   height: 10px;
 
-  background: linear-gradient(90deg, #b88a2a 0%, var(--color-gold) 30%, #F5D77F 50%, var(--color-gold) 70%, #b88a2a 100%);
+  background: linear-gradient(90deg, #BC8429 0%, var(--color-gold) 30%, #F5D77F 50%, var(--color-gold) 70%, #BC8429 100%);
 
   clip-path: ellipse(75% 100% at 50% 100%);
 
@@ -1279,7 +1279,7 @@ button {
 
   min-height: 480px;
 
-  background: linear-gradient(105deg, var(--color-navy) 0%, #002860 42%, rgba(0, 59, 128, 0.4) 75%),
+  background: linear-gradient(105deg, var(--color-navy) 0%, #002860 42%, rgba(0, 81, 130, 0.4) 75%),
 
     url('../images/hero-makkah.jpg') no-repeat center right / cover;
 
@@ -1314,7 +1314,7 @@ button {
 
   height: 12px;
 
-  background: linear-gradient(90deg, #b88a2a 0%, var(--color-gold) 30%, #F5D77F 50%, var(--color-gold) 70%, #b88a2a 100%);
+  background: linear-gradient(90deg, #BC8429 0%, var(--color-gold) 30%, #F5D77F 50%, var(--color-gold) 70%, #BC8429 100%);
 
   clip-path: ellipse(75% 100% at 50% 100%);
 
@@ -1432,7 +1432,7 @@ button {
 
   transform: translateY(-2px);
 
-  box-shadow: 0 8px 24px rgba(212, 163, 61, 0.5);
+  box-shadow: 0 8px 24px rgba(218, 160, 63, 0.5);
 
   color: var(--color-white);
 
@@ -1478,7 +1478,7 @@ button {
 
   transform: translateY(-2px);
 
-  box-shadow: 0 6px 18px rgba(0, 29, 73, 0.4);
+  box-shadow: 0 6px 18px rgba(1, 34, 58, 0.4);
 
   color: var(--color-white);
 
@@ -1722,7 +1722,7 @@ button {
 
   overflow: hidden;
 
-  box-shadow: 0 4px 18px rgba(0, 29, 73, 0.08);
+  box-shadow: 0 4px 18px rgba(1, 34, 58, 0.08);
 
   border: 1px solid #EDF2F7;
 
@@ -1742,7 +1742,7 @@ button {
 
   transform: translateY(-6px);
 
-  box-shadow: 0 12px 28px rgba(0, 29, 73, 0.14);
+  box-shadow: 0 12px 28px rgba(1, 34, 58, 0.14);
 
   border-color: var(--color-gold-border);
 
@@ -1876,7 +1876,7 @@ button {
 
   min-height: 460px;
 
-  background: linear-gradient(105deg, var(--color-navy) 0%, #002b66 40%, rgba(0, 59, 128, 0.3) 70%),
+  background: linear-gradient(105deg, var(--color-navy) 0%, #043A5E 40%, rgba(0, 81, 130, 0.3) 70%),
 
     url('../images/dest-malaysia.jpg') no-repeat center right / cover;
 
@@ -2054,7 +2054,7 @@ button {
 
   min-height: 460px;
 
-  background: linear-gradient(105deg, var(--color-navy) 0%, #00265c 42%, rgba(0, 59, 128, 0.25) 75%),
+  background: linear-gradient(105deg, var(--color-navy) 0%, #00265c 42%, rgba(0, 81, 130, 0.25) 75%),
 
     url('../images/visa-landmarks-hero.jpg') no-repeat center right / cover;
 
@@ -2154,7 +2154,7 @@ button {
 
   text-align: center;
 
-  box-shadow: 0 4px 14px rgba(0, 29, 73, 0.04);
+  box-shadow: 0 4px 14px rgba(1, 34, 58, 0.04);
 
   transition: all var(--transition-normal);
 
@@ -2174,7 +2174,7 @@ button {
 
   transform: translateY(-5px);
 
-  box-shadow: 0 10px 25px rgba(0, 29, 73, 0.1);
+  box-shadow: 0 10px 25px rgba(1, 34, 58, 0.1);
 
   border-color: var(--color-gold-border);
 
@@ -2330,7 +2330,7 @@ button {
 
   margin-bottom: 16px;
 
-  box-shadow: 0 6px 18px rgba(212, 163, 61, 0.15);
+  box-shadow: 0 6px 18px rgba(218, 160, 63, 0.15);
 
   transition: transform var(--transition-normal);
 
@@ -2572,7 +2572,7 @@ button {
 
   overflow: hidden;
 
-  box-shadow: 0 6px 20px rgba(0, 29, 73, 0.08);
+  box-shadow: 0 6px 20px rgba(1, 34, 58, 0.08);
 
   height: 220px;
 
@@ -2616,7 +2616,7 @@ button {
 
   inset: 0;
 
-  background: linear-gradient(180deg, rgba(0, 29, 73, 0) 35%, rgba(0, 29, 73, 0.9) 100%);
+  background: linear-gradient(180deg, rgba(1, 34, 58, 0) 35%, rgba(1, 34, 58, 0.9) 100%);
 
   display: flex;
 
@@ -2872,7 +2872,7 @@ button {
 
   padding: 30px 26px;
 
-  box-shadow: 0 6px 24px rgba(0, 29, 73, 0.06);
+  box-shadow: 0 6px 24px rgba(1, 34, 58, 0.06);
 
   border: 1px solid #EEF2F6;
 
@@ -2894,7 +2894,7 @@ button {
 
   border-color: var(--color-gold-border);
 
-  box-shadow: 0 12px 30px rgba(0, 29, 73, 0.1);
+  box-shadow: 0 12px 30px rgba(1, 34, 58, 0.1);
 
 }
 
@@ -3124,7 +3124,7 @@ button {
 
   flex-shrink: 0;
 
-  box-shadow: 0 4px 12px rgba(212, 163, 61, 0.3);
+  box-shadow: 0 4px 12px rgba(218, 160, 63, 0.3);
 
 }
 
@@ -3212,7 +3212,7 @@ button {
 
   border-color: var(--color-primary-blue);
 
-  box-shadow: 0 0 0 3px rgba(0, 59, 128, 0.1);
+  box-shadow: 0 0 0 3px rgba(0, 81, 130, 0.1);
 
   outline: none;
 
@@ -3242,7 +3242,7 @@ button {
 
   overflow: hidden;
 
-  box-shadow: 0 10px 30px rgba(0, 29, 73, 0.12);
+  box-shadow: 0 10px 30px rgba(1, 34, 58, 0.12);
 
   border: 1px solid #EDF2F7;
 
@@ -3272,7 +3272,7 @@ button {
 
   overflow: hidden;
 
-  box-shadow: 0 8px 25px rgba(0, 29, 73, 0.08);
+  box-shadow: 0 8px 25px rgba(1, 34, 58, 0.08);
 
   border: 1px solid #EDF2F7;
 
@@ -3448,7 +3448,7 @@ button {
 
   overflow: hidden;
 
-  box-shadow: 0 16px 40px rgba(0, 29, 73, 0.22),
+  box-shadow: 0 16px 40px rgba(1, 34, 58, 0.22),
 
     inset 0 0 0 12px #E2E8F0,
 
@@ -3661,7 +3661,7 @@ button {
 
   overflow: hidden;
 
-  box-shadow: 0 10px 30px rgba(0, 29, 73, 0.12);
+  box-shadow: 0 10px 30px rgba(1, 34, 58, 0.12);
 
   height: 270px;
 
@@ -3677,7 +3677,7 @@ button {
 
   transform: translateY(-4px);
 
-  box-shadow: 0 16px 36px rgba(0, 29, 73, 0.18);
+  box-shadow: 0 16px 36px rgba(1, 34, 58, 0.18);
 
   border-color: var(--color-gold-border);
 
@@ -3715,7 +3715,7 @@ button {
 
   min-height: 480px;
 
-  background: linear-gradient(105deg, var(--color-navy) 0%, #002860 45%, rgba(0, 59, 128, 0.45) 75%),
+  background: linear-gradient(105deg, var(--color-navy) 0%, #002860 45%, rgba(0, 81, 130, 0.45) 75%),
 
     url('../images/dest-saudi.jpg') no-repeat center right / cover;
 
@@ -3927,7 +3927,7 @@ button {
 
   overflow: hidden;
 
-  box-shadow: 0 6px 24px rgba(0, 29, 73, 0.08);
+  box-shadow: 0 6px 24px rgba(1, 34, 58, 0.08);
 
   border: 1px solid #EDF2F7;
 
@@ -3947,7 +3947,7 @@ button {
 
   transform: translateY(-8px);
 
-  box-shadow: 0 16px 36px rgba(0, 29, 73, 0.14);
+  box-shadow: 0 16px 36px rgba(1, 34, 58, 0.14);
 
   border-color: var(--color-gold-border);
 
@@ -4101,7 +4101,7 @@ button {
 
   margin-top: auto;
 
-  box-shadow: 0 4px 12px rgba(212, 163, 61, 0.3);
+  box-shadow: 0 4px 12px rgba(218, 160, 63, 0.3);
 
 }
 
@@ -4113,7 +4113,7 @@ button {
 
   color: var(--color-white);
 
-  box-shadow: 0 6px 18px rgba(212, 163, 61, 0.45);
+  box-shadow: 0 6px 18px rgba(218, 160, 63, 0.45);
 
 }
 
@@ -4263,7 +4263,7 @@ button {
 
   height: 8px;
 
-  background: linear-gradient(90deg, #b88a2a 0%, var(--color-gold) 35%, #F7DC8D 50%, var(--color-gold) 65%, #b88a2a 100%);
+  background: linear-gradient(90deg, #BC8429 0%, var(--color-gold) 35%, #F7DC8D 50%, var(--color-gold) 65%, #BC8429 100%);
 
 }
 
@@ -4493,7 +4493,7 @@ button {
 
   height: 100%;
 
-  background-color: rgba(0, 29, 73, 0.7);
+  background-color: rgba(1, 34, 58, 0.7);
 
   backdrop-filter: blur(5px);
 
@@ -4685,7 +4685,7 @@ button {
 
   border-color: var(--color-primary-blue);
 
-  box-shadow: 0 0 0 3px rgba(0, 59, 128, 0.12);
+  box-shadow: 0 0 0 3px rgba(0, 81, 130, 0.12);
 
 }
 
@@ -5058,7 +5058,7 @@ button {
 
   border-radius: 6px;
 
-  box-shadow: 0 4px 14px rgba(212, 163, 61, 0.35);
+  box-shadow: 0 4px 14px rgba(218, 160, 63, 0.35);
 
   display: inline-flex;
 
@@ -5082,7 +5082,7 @@ button {
 
   transform: translateY(-2px);
 
-  box-shadow: 0 6px 18px rgba(212, 163, 61, 0.5);
+  box-shadow: 0 6px 18px rgba(218, 160, 63, 0.5);
 
   color: var(--color-navy);
 
@@ -5224,9 +5224,9 @@ button {
 
   padding: 28px 36px 36px;
 
-  box-shadow: 0 18px 50px rgba(0, 29, 73, 0.12), 0 4px 16px rgba(0, 0, 0, 0.04);
+  box-shadow: 0 18px 50px rgba(1, 34, 58, 0.12), 0 4px 16px rgba(0, 0, 0, 0.04);
 
-  border: 1px solid rgba(212, 163, 61, 0.3);
+  border: 1px solid rgba(218, 160, 63, 0.3);
 
 }
 
@@ -5298,7 +5298,7 @@ button {
 
   color: var(--color-white);
 
-  box-shadow: 0 4px 14px rgba(0, 29, 73, 0.25);
+  box-shadow: 0 4px 14px rgba(1, 34, 58, 0.25);
 
 }
 
@@ -5424,7 +5424,7 @@ button {
 
   background-color: var(--color-white);
 
-  box-shadow: 0 0 0 4px rgba(212, 163, 61, 0.15);
+  box-shadow: 0 0 0 4px rgba(218, 160, 63, 0.15);
 
 }
 
@@ -5486,7 +5486,7 @@ button {
 
   cursor: pointer;
 
-  box-shadow: 0 8px 24px rgba(212, 163, 61, 0.38);
+  box-shadow: 0 8px 24px rgba(218, 160, 63, 0.38);
 
   transition: all var(--transition-normal);
 
@@ -5502,7 +5502,7 @@ button {
 
   transform: translateY(-2px);
 
-  box-shadow: 0 12px 30px rgba(212, 163, 61, 0.55);
+  box-shadow: 0 12px 30px rgba(218, 160, 63, 0.55);
 
 }
 
@@ -5578,7 +5578,7 @@ button {
 
   margin-bottom: 14px;
 
-  box-shadow: 0 6px 18px rgba(212, 163, 61, 0.15);
+  box-shadow: 0 6px 18px rgba(218, 160, 63, 0.15);
 
   transition: all var(--transition-fast);
 
@@ -5590,7 +5590,7 @@ button {
 
   background: var(--color-gold);
 
-  box-shadow: 0 8px 24px rgba(212, 163, 61, 0.4);
+  box-shadow: 0 8px 24px rgba(218, 160, 63, 0.4);
 
 }
 
@@ -5966,9 +5966,9 @@ button {
 
   gap: 8px;
 
-  background: rgba(212, 163, 61, 0.16);
+  background: rgba(218, 160, 63, 0.16);
 
-  border: 1px solid rgba(212, 163, 61, 0.45);
+  border: 1px solid rgba(218, 160, 63, 0.45);
 
   color: var(--color-gold);
 
@@ -6082,7 +6082,7 @@ button {
 
   background: rgba(0, 22, 54, 0.65);
 
-  border: 1.5px solid rgba(212, 163, 61, 0.55);
+  border: 1.5px solid rgba(218, 160, 63, 0.55);
 
   display: flex;
 
@@ -6110,7 +6110,7 @@ button {
 
   transform: translateY(-50%) scale(1.12);
 
-  box-shadow: 0 8px 24px rgba(212, 163, 61, 0.45);
+  box-shadow: 0 8px 24px rgba(218, 160, 63, 0.45);
 
 }
 
@@ -6182,7 +6182,7 @@ button {
 
   border-radius: 30px;
 
-  border: 1px solid rgba(212, 163, 61, 0.25);
+  border: 1px solid rgba(218, 160, 63, 0.25);
 
 }
 
@@ -6214,7 +6214,7 @@ button {
 
 .dot-btn:hover {
 
-  background: rgba(212, 163, 61, 0.8);
+  background: rgba(218, 160, 63, 0.8);
 
 }
 
@@ -6228,7 +6228,7 @@ button {
 
   background: var(--color-gold);
 
-  box-shadow: 0 0 12px rgba(212, 163, 61, 0.7);
+  box-shadow: 0 0 12px rgba(218, 160, 63, 0.7);
 
 }
 
@@ -6706,7 +6706,7 @@ a.visa-country-card .country-sub {
 
   background: #E8F4FD;
 
-  color: #003B80;
+  color: #005182;
 
   border: 1px solid #BEE3F8;
 
@@ -6902,7 +6902,7 @@ a.visa-country-card .country-sub {
 
   border: 2px solid var(--color-gold);
 
-  box-shadow: 0 8px 24px rgba(0, 29, 73, 0.18);
+  box-shadow: 0 8px 24px rgba(1, 34, 58, 0.18);
 
   transition: all var(--transition-normal);
 
@@ -6920,7 +6920,7 @@ a.visa-country-card .country-sub {
 
   transform: translateY(-3px);
 
-  box-shadow: 0 12px 28px rgba(212, 163, 61, 0.38);
+  box-shadow: 0 12px 28px rgba(218, 160, 63, 0.38);
 
   border-color: #FFFFFF;
 
@@ -6998,7 +6998,7 @@ a.visa-country-card .country-sub {
 
   inset: 0;
 
-  background: linear-gradient(180deg, rgba(0, 18, 48, 0.78) 0%, rgba(0, 29, 73, 0.88) 100%);
+  background: linear-gradient(180deg, rgba(0, 22, 39, 0.78) 0%, rgba(1, 34, 58, 0.88) 100%);
 
   z-index: 1;
 
@@ -7420,7 +7420,7 @@ a.visa-country-card .country-sub {
 
   left: 14px;
 
-  background: rgba(0, 29, 73, 0.88);
+  background: rgba(1, 34, 58, 0.88);
 
   color: #FFFFFF;
 
@@ -7434,7 +7434,7 @@ a.visa-country-card .country-sub {
 
   letter-spacing: 0.5px;
 
-  border: 1px solid rgba(212, 163, 61, 0.4);
+  border: 1px solid rgba(218, 160, 63, 0.4);
 
 }
 
@@ -7969,7 +7969,7 @@ a.visa-country-card .country-sub {
 
   inset: 0;
 
-  background: linear-gradient(180deg, rgba(0, 0, 0, 0) 35%, rgba(0, 18, 48, 0.88) 100%);
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0) 35%, rgba(0, 22, 39, 0.88) 100%);
 
   display: flex;
 
@@ -8011,7 +8011,7 @@ a.visa-country-card .country-sub {
 
   padding: 24px 28px;
 
-  box-shadow: 0 6px 26px rgba(0, 29, 73, 0.06);
+  box-shadow: 0 6px 26px rgba(1, 34, 58, 0.06);
 
   margin-bottom: 34px;
 
@@ -8385,7 +8385,7 @@ a.visa-country-card .country-sub {
   border-radius: 25px;
   border: none;
   cursor: pointer;
-  box-shadow: 0 4px 14px rgba(212, 163, 61, 0.35);
+  box-shadow: 0 4px 14px rgba(218, 160, 63, 0.35);
   transition: all 0.25s ease;
 }
 
@@ -8395,7 +8395,7 @@ a.visa-country-card .country-sub {
   background: linear-gradient(135deg, #ECC26B 0%, var(--color-gold) 100%);
   color: var(--color-navy) !important;
   transform: translateY(-2px);
-  box-shadow: 0 6px 18px rgba(212, 163, 61, 0.5);
+  box-shadow: 0 6px 18px rgba(218, 160, 63, 0.5);
 }
 
 
@@ -8438,7 +8438,7 @@ a.visa-country-card .country-sub {
 
   overflow: hidden;
 
-  box-shadow: 0 6px 24px rgba(0, 29, 73, 0.06);
+  box-shadow: 0 6px 24px rgba(1, 34, 58, 0.06);
 
   transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
 
@@ -8454,7 +8454,7 @@ a.visa-country-card .country-sub {
 
   transform: translateY(-6px);
 
-  box-shadow: 0 14px 34px rgba(0, 29, 73, 0.12);
+  box-shadow: 0 14px 34px rgba(1, 34, 58, 0.12);
 
   border-color: #FED7AA;
 
@@ -8746,13 +8746,13 @@ a.visa-country-card .country-sub {
 }
 
 .tag-flight-code {
-  background: #d4a33dc7;
+  background: #DAA03Fc7;
   color: #0F172A;
   font-weight: 700;
   font-size: 0.76rem;
   padding: 2px 8px;
   border-radius: 4px;
-  /* border: 1px solid #D4A33D; */
+  /* border: 1px solid #DAA03F; */
 }
 
 
@@ -8870,7 +8870,7 @@ a.visa-country-card .country-sub {
   gap: 6px;
   border: none;
   cursor: pointer;
-  box-shadow: 0 4px 12px rgba(212, 163, 61, 0.28);
+  box-shadow: 0 4px 12px rgba(218, 160, 63, 0.28);
   transition: all 0.25s ease;
   white-space: nowrap;
 }
@@ -8881,7 +8881,7 @@ a.visa-country-card .country-sub {
   background: linear-gradient(135deg, #ECC26B 0%, var(--color-gold) 100%);
   color: var(--color-navy) !important;
   transform: translateY(-2px);
-  box-shadow: 0 6px 16px rgba(212, 163, 61, 0.4);
+  box-shadow: 0 6px 16px rgba(218, 160, 63, 0.4);
 }
 
 
@@ -9836,7 +9836,7 @@ a.visa-country-card .country-sub {
   align-items: center;
   gap: 6px;
   transition: all 0.25s ease;
-  box-shadow: 0 4px 12px rgba(212, 163, 61, 0.28);
+  box-shadow: 0 4px 12px rgba(218, 160, 63, 0.28);
 }
 
 
@@ -9845,7 +9845,7 @@ a.visa-country-card .country-sub {
   background: linear-gradient(135deg, #ECC26B 0%, var(--color-gold) 100%);
   color: var(--color-navy);
   transform: translateX(3px);
-  box-shadow: 0 6px 16px rgba(212, 163, 61, 0.4);
+  box-shadow: 0 6px 16px rgba(218, 160, 63, 0.4);
 }
 
 
@@ -9983,7 +9983,7 @@ a.visa-country-card .country-sub {
   padding: 36px 24px !important;
   text-align: center !important;
   margin-top: 36px !important;
-  box-shadow: 0 4px 20px rgba(0, 29, 73, 0.06) !important;
+  box-shadow: 0 4px 20px rgba(1, 34, 58, 0.06) !important;
 }
 
 .custom-promo-icon {
@@ -9996,7 +9996,7 @@ a.visa-country-card .country-sub {
   align-items: center;
   justify-content: center;
   margin: 0 auto 16px;
-  box-shadow: 0 6px 16px rgba(0, 29, 73, 0.2) !important;
+  box-shadow: 0 6px 16px rgba(1, 34, 58, 0.2) !important;
 }
 
 .custom-promo-title {
@@ -10039,7 +10039,7 @@ a.visa-country-card .country-sub {
 /* ==========================================================================
    REGISTRATION PORTAL / BECOME AN AGENT PAGE
    Link International Travels & Tours Color Scheme
-   Midnight Navy: #001D49, Warm Gold: #D4A33D, Crisp White: #FFFFFF
+   Midnight Navy: #01223A, Warm Gold: #DAA03F, Crisp White: #FFFFFF
    ========================================================================== */
 
 /* Navbar Action Button adjustments */
@@ -10067,20 +10067,20 @@ a.visa-country-card .country-sub {
   background: var(--color-primary-blue) !important;
   border-color: var(--color-primary-blue) !important;
   color: var(--color-white) !important;
-  box-shadow: 0 4px 14px rgba(0, 59, 128, 0.35) !important;
+  box-shadow: 0 4px 14px rgba(0, 81, 130, 0.35) !important;
   transform: translateY(-1px) !important;
 }
 
 .btn-navbar-agent.active-page {
-  background: linear-gradient(135deg, var(--color-gold) 0%, #b8860b 100%) !important;
+  background: linear-gradient(135deg, var(--color-gold) 0%, #BC8429 100%) !important;
   border-color: var(--color-gold) !important;
   color: var(--color-navy) !important;
-  box-shadow: 0 4px 12px rgba(212, 163, 61, 0.35) !important;
+  box-shadow: 0 4px 12px rgba(218, 160, 63, 0.35) !important;
 }
 
 /* Portal Page Wrapper */
 .portal-page-wrapper {
-  background: radial-gradient(circle at 50% 12%, #0b254e 0%, #001d49 60%, #001026 100%);
+  background: radial-gradient(circle at 50% 12%, #0A3554 0%, #01223A 60%, #001526 100%);
   min-height: calc(100vh - 80px);
   padding: 48px 20px 80px;
   display: flex;
@@ -10098,7 +10098,7 @@ a.visa-country-card .country-sub {
   right: 0;
   bottom: 0;
   background-image: 
-    radial-gradient(rgba(212, 163, 61, 0.08) 1px, transparent 1px),
+    radial-gradient(rgba(218, 160, 63, 0.08) 1px, transparent 1px),
     radial-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px);
   background-size: 32px 32px, 16px 16px;
   background-position: 0 0, 16px 16px;
@@ -10112,10 +10112,10 @@ a.visa-country-card .country-sub {
   width: 100%;
   max-width: 980px;
   background: #081B38;
-  border: 1px solid rgba(212, 163, 61, 0.35);
+  border: 1px solid rgba(218, 160, 63, 0.35);
   border-radius: 20px;
   padding: 38px 45px 32px;
-  box-shadow: 0 25px 60px rgba(0, 10, 25, 0.75), 0 0 35px rgba(212, 163, 61, 0.12);
+  box-shadow: 0 25px 60px rgba(0, 10, 25, 0.75), 0 0 35px rgba(218, 160, 63, 0.12);
   color: var(--color-white);
   transition: all 0.3s ease;
 }
@@ -10134,7 +10134,7 @@ a.visa-country-card .country-sub {
   border-radius: 12px;
   box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
   margin-bottom: 14px;
-  border: 1px solid rgba(212, 163, 61, 0.3);
+  border: 1px solid rgba(218, 160, 63, 0.3);
 }
 
 .portal-logo-wrap img {
@@ -10294,7 +10294,7 @@ a.visa-country-card .country-sub {
 .portal-input {
   width: 100%;
   background: #FFFFFF;
-  color: #001D49;
+  color: #01223A;
   border: 1.5px solid #CBD5E1;
   border-radius: 8px;
   padding: 10px 14px;
@@ -10317,7 +10317,7 @@ a.visa-country-card .country-sub {
 .portal-input:focus {
   outline: none;
   border-color: var(--color-gold);
-  box-shadow: 0 0 0 3px rgba(212, 163, 61, 0.25);
+  box-shadow: 0 0 0 3px rgba(218, 160, 63, 0.25);
   background: #FFFFFF;
 }
 
@@ -10328,8 +10328,8 @@ a.visa-country-card .country-sub {
   justify-content: space-between;
   padding: 10px 18px;
   border-radius: 8px;
-  border: 1px solid rgba(212, 163, 61, 0.35);
-  background: rgba(212, 163, 61, 0.08);
+  border: 1px solid rgba(218, 160, 63, 0.35);
+  background: rgba(218, 160, 63, 0.08);
   margin-bottom: 20px;
 }
 
@@ -10440,7 +10440,7 @@ a.visa-country-card .country-sub {
 .btn-file-pill {
   background: #FFF7E6;
   color: #996500;
-  border: 1px solid #E8D3A5;
+  border: 1px solid #EED8A8;
   border-radius: 6px;
   font-size: 0.78rem;
   font-weight: 700;
@@ -10469,8 +10469,8 @@ a.visa-country-card .country-sub {
   align-items: center;
   justify-content: center;
   gap: 10px;
-  background: linear-gradient(135deg, #D4A33D 0%, #B8860B 100%);
-  color: #001D49;
+  background: linear-gradient(135deg, #DAA03F 0%, #BC8429 100%);
+  color: #01223A;
   font-size: 1rem;
   font-weight: 800;
   letter-spacing: 0.8px;
@@ -10479,14 +10479,14 @@ a.visa-country-card .country-sub {
   border: none;
   border-radius: 8px;
   cursor: pointer;
-  box-shadow: 0 4px 18px rgba(212, 163, 61, 0.4);
+  box-shadow: 0 4px 18px rgba(218, 160, 63, 0.4);
   transition: all 0.3s ease;
   font-family: inherit;
 }
 
 .btn-portal-submit:hover {
   transform: translateY(-2px);
-  box-shadow: 0 8px 25px rgba(212, 163, 61, 0.55);
+  box-shadow: 0 8px 25px rgba(218, 160, 63, 0.55);
   filter: brightness(1.05);
 }
 
@@ -10558,12 +10558,12 @@ a.visa-country-card .country-sub {
 
 /* ==========================================================================
    EXECUTIVE LEADERSHIP TEAM SECTION (About Us)
-   Brand Colors: Navy #001D49, Blue #003B80, Gold #D4A33D, Light #F8FAFC
+   Brand Colors: Navy #01223A, Blue #005182, Gold #DAA03F, Light #F8FAFC
    ========================================================================== */
 .leadership-team-section {
   padding: 80px 0 95px;
   background: linear-gradient(180deg, #F8FAFC 0%, #FFFFFF 50%, #F1F5F9 100%);
-  border-top: 1px solid rgba(0, 29, 73, 0.08);
+  border-top: 1px solid rgba(1, 34, 58, 0.08);
   position: relative;
 }
 
@@ -10579,8 +10579,8 @@ a.visa-country-card .country-sub {
   gap: 8px;
   padding: 6px 18px;
   border-radius: 50px;
-  background: rgba(212, 163, 61, 0.12);
-  color: #B38322;
+  background: rgba(218, 160, 63, 0.12);
+  color: #B57F26;
   font-size: 0.82rem;
   font-weight: 700;
   text-transform: uppercase;
@@ -10616,8 +10616,8 @@ a.visa-country-card .country-sub {
   background: #FFFFFF;
   border-radius: 20px;
   overflow: hidden;
-  box-shadow: 0 12px 35px rgba(0, 29, 73, 0.08);
-  border: 1px solid rgba(0, 29, 73, 0.08);
+  box-shadow: 0 12px 35px rgba(1, 34, 58, 0.08);
+  border: 1px solid rgba(1, 34, 58, 0.08);
   transition: transform 0.3s cubic-bezier(0.2, 0, 0, 1), box-shadow 0.3s cubic-bezier(0.2, 0, 0, 1), border-color 0.3s ease;
   display: flex;
   flex-direction: column;
@@ -10625,12 +10625,12 @@ a.visa-country-card .country-sub {
 
 .leadership-card:hover {
   transform: translateY(-6px);
-  box-shadow: 0 20px 45px rgba(0, 29, 73, 0.14);
-  border-color: rgba(212, 163, 61, 0.4);
+  box-shadow: 0 20px 45px rgba(1, 34, 58, 0.14);
+  border-color: rgba(218, 160, 63, 0.4);
 }
 
 .leadership-card-top-banner {
-  background: linear-gradient(135deg, #001D49 0%, #003B80 100%);
+  background: linear-gradient(135deg, #01223A 0%, #005182 100%);
   padding: 30px 24px 85px;
   text-align: center;
   position: relative;
@@ -10641,8 +10641,8 @@ a.visa-country-card .country-sub {
   display: inline-block;
   padding: 5px 14px;
   border-radius: 50px;
-  background: rgba(212, 163, 61, 0.2);
-  border: 1px solid rgba(212, 163, 61, 0.45);
+  background: rgba(218, 160, 63, 0.2);
+  border: 1px solid rgba(218, 160, 63, 0.45);
   color: #F5D37E;
   font-size: 0.76rem;
   font-weight: 700;
@@ -10659,7 +10659,7 @@ a.visa-country-card .country-sub {
   height: 146px;
   border-radius: 50%;
   border: 4px solid var(--color-gold);
-  box-shadow: 0 10px 28px rgba(0, 29, 73, 0.25);
+  box-shadow: 0 10px 28px rgba(1, 34, 58, 0.25);
   overflow: hidden;
   background: #FFFFFF;
   z-index: 2;
@@ -10701,7 +10701,7 @@ a.visa-country-card .country-sub {
 .leader-designation {
   font-size: 0.92rem;
   font-weight: 700;
-  color: #B38322;
+  color: #B57F26;
   text-transform: uppercase;
   letter-spacing: 0.8px;
   margin-bottom: 2px;
@@ -10744,7 +10744,7 @@ a.visa-country-card .country-sub {
   width: 100%;
   padding: 11px 20px;
   border-radius: 10px;
-  background: #001D49;
+  background: #01223A;
   color: #FFFFFF;
   font-size: 0.88rem;
   font-weight: 700;
@@ -10756,8 +10756,8 @@ a.visa-country-card .country-sub {
 
 .leader-whatsapp-btn:hover {
   background: var(--color-gold);
-  color: #001D49;
-  box-shadow: 0 6px 18px rgba(212, 163, 61, 0.35);
+  color: #01223A;
+  box-shadow: 0 6px 18px rgba(218, 160, 63, 0.35);
   transform: translateY(-2px);
 }
 
@@ -10839,3 +10839,90 @@ a.visa-country-card .country-sub {
   }
 }
 
+
+
+/* ==========================================================================
+   CEO MESSAGE SECTION (Home) - Mani Travel and Tours brand: Navy / Blue / Gold
+   ========================================================================== */
+.ceo-message-section {
+  padding: 80px 0 30px;
+  background: linear-gradient(180deg, #FFFFFF 0%, #F4F8FC 100%);
+}
+.ceo-message-card {
+  position: relative;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 56px 56px 44px;
+  background: #FFFFFF;
+  border-radius: 22px;
+  border: 1px solid rgba(1, 34, 58, 0.08);
+  border-top: 5px solid var(--color-gold);
+  box-shadow: 0 20px 50px rgba(1, 34, 58, 0.10);
+  text-align: center;
+}
+.ceo-message-badge {
+  width: 76px;
+  height: 76px;
+  margin: -94px auto 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--color-navy) 0%, var(--color-primary-blue) 100%);
+  color: var(--color-gold);
+  border: 4px solid #FFFFFF;
+  box-shadow: 0 10px 24px rgba(1, 34, 58, 0.25);
+}
+.ceo-message-eyebrow {
+  display: inline-block;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 1.6px;
+  text-transform: uppercase;
+  color: var(--color-gold-hover);
+  margin-bottom: 12px;
+}
+.ceo-message-title {
+  font-family: var(--font-serif, 'Playfair Display', Georgia, serif);
+  font-size: 2rem;
+  line-height: 1.3;
+  color: var(--color-navy);
+  margin: 0 auto 26px;
+  max-width: 720px;
+}
+.ceo-message-body {
+  text-align: left;
+  color: #3B4A63;
+  font-size: 1.02rem;
+  line-height: 1.8;
+}
+.ceo-message-body p { margin: 0 0 16px; }
+.ceo-message-body p:last-child { font-weight: 600; color: var(--color-navy); }
+.ceo-message-signature {
+  margin-top: 28px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+.ceo-sign-line {
+  width: 60px;
+  height: 3px;
+  border-radius: 3px;
+  background: linear-gradient(90deg, var(--color-primary-blue), var(--color-gold));
+  margin-bottom: 8px;
+}
+.ceo-sign-name {
+  font-family: var(--font-serif, 'Playfair Display', Georgia, serif);
+  font-size: 1.4rem;
+  color: var(--color-navy);
+}
+.ceo-sign-role { font-size: 0.92rem; font-weight: 600; color: var(--color-primary-blue); }
+.ceo-sign-company { font-size: 0.85rem; letter-spacing: 0.5px; color: var(--color-gold-hover); font-weight: 700; text-transform: uppercase; }
+
+@media (max-width: 768px) {
+  .ceo-message-section { padding: 70px 0 20px; }
+  .ceo-message-card { padding: 50px 22px 32px; }
+  .ceo-message-title { font-size: 1.45rem; }
+  .ceo-message-body { font-size: 0.97rem; }
+}
